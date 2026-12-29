@@ -159,7 +159,7 @@ strip_char_from_str(char c, char* str) {
 uint32_t
 get_word_count_in_file(FILE* file) {
     uint32_t words_in_file = 0;
-    char ch;
+    int ch;
     bool on_word = false;
     while ((ch = fgetc(file)) != EOF) {
         if(ch == ' ' || ch == '\t' || ch == '\0' || ch == '\n') {
