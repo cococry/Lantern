@@ -14,9 +14,9 @@ that can be used for multiple purposes.
 The language has **access to the underlying memory structure** and in general
 is desinged to be easily used as a [low level programming language](https://en.wikipedia.org/wiki/Low-level_programming_language) too.
 
-Lantern is, due to the stackbased paradigm of the language it is written in 
+Lantern is, due to the stack-based paradigm of the language, written in 
 [reverse polish notation](https://en.wikipedia.org/wiki/Reverse_Polish_notation).
-wich sets it apart from a lot languages that work with AST or other structures.
+wich sets it apart from many languages that work with AST or other structures.
 
 ## Feature list
 
